@@ -1,0 +1,26 @@
+import type { Messages } from '../messages.ts'
+
+export const zh: Messages = {
+  app: { name: 'SunGrid Studio', subtitle: '可视化太阳能工程与接线工作室', tagline: '放置设备、绘制电缆，并观察实时 24 小时电力系统。' },
+  theme: { dark: '深色', light: '浅色', toggle: '切换配色' },
+  lang: { label: '语言' },
+  actions: { share: '分享链接', copied: '链接已复制', print: '打印 / PDF', undo: '撤销', redo: '重做', clear: '清空画布', fit: '适应视图', templates: '模板', report: '24小时曲线与物料', close: '关闭', delete: '删除', duplicate: '复制', rotate: '旋转' },
+  palette: { title: '设备面板', search: '搜索组件', hint: '拖到画布，或先点击再放置。' , collapse: '隐藏面板', expand: '显示面板' },
+  groups: { pv: '光伏阵列', inverter: '混合逆变器', battery: '电池组', source: '电源', protection: '保护', load: '家用电器' },
+  nodes: { pv450: '光伏阵列 450W 单晶', pv550: '光伏阵列 550W 双面', pv650: '光伏阵列 650W N型', inv3: '混合逆变器 3kVA 24V', inv5: '混合逆变器 5kVA 48V', inv8: '混合逆变器 8kVA 48V', inv11: '混合逆变器 11kVA 48V', bat12gel: '12V 200Ah 管式/胶体', bat24lfp: '24V 100Ah 磷酸铁锂', bat48lfp: '48V 100Ah 磷酸铁锂机架', grid: '市电电表', generator: '备用发电机', dcIsolator: '直流隔离开关/断路器', acPanel: '交流配电箱', ac1inv: '变频空调 1 匹', ac1std: '定频空调 1 匹', ac2inv: '变频空调 2 匹', fridge: '变频冰箱', pump: '水泵 0.5 马力', tv: '智能电视', router: '无线路由 + 光猫', led: 'LED 照明套装', washer: '洗衣机', laptop: '笔记本 / 电脑', heater: '电暖器', custom: '自定义电器' },
+  empty: { hint: '从面板拖入组件，或点击一个入门模板' },
+  templates: { title: '入门模板', smallHome: '小户型 3kVA', smallHomeHint: '已接线备用系统，含冰箱、照明、路由和电视', familyHome: '家庭住宅 5kVA + 变频空调', familyHomeHint: '1 匹变频空调、冰箱、水泵与洗衣机的日常舒适配置', cabin: '离网小屋 8kVA', cabinHint: '带发电机备用的独立太阳能小屋' },
+  inspector: { title: '检查器', empty: '选择组件或电缆以编辑属性。', qty: '数量', watts: '功率', series: '串联组件', parallel: '并联组串', tilt: '倾角 °', azimuth: '方位角 °', batteries: '电池数量', price: '单价（美元）', enabled: '启用', schedule: '时段', gridHours: '市电小时', genKva: '发电机 kVA', name: '名称', dayHours: '白天小时', nightHours: '夜间小时' , collapse: '隐藏检查器', expand: '显示检查器' },
+  schedules: { always: '24 小时', day: '白天', night: '夜间', evening: '晚高峰', morning: '早晨', custom: '自定义小时' },
+  kpi: { solar: '光伏', load: '负荷', soc: '电池荷电', autonomy: '自持', cost: '预估造价' },
+  dock: { play: '播放', pause: '暂停', hour: '小时', city: '城市', season: '季节', summer: '夏季', shoulder: '春秋', winter: '冬季', day: '白天', night: '夜间' },
+  cities: { damascus: '大马士革', beirut: '贝鲁特', amman: '安曼', baghdad: '巴格达', cairo: '开罗', riyadh: '利雅得', dubai: '迪拜', sanaa: '萨那', casablanca: '卡萨布兰卡', istanbul: '伊斯坦布尔', madrid: '马德里', berlin: '柏林', rome: '罗马', phoenix: '凤凰城', losangeles: '洛杉矶', custom: '自定义日照时数' },
+  chart: { title: '24 小时仿真', solar: '光伏出力', load: '家庭负荷', soc: '电池荷电状态', grid: '电网 / 发电机', dod: '放电深度安全下限', hour: '小时', net: '净值', tooltip: '{hour}:00  光伏 {solar} W  负荷 {load} W  净值 {net} W  荷电 {soc}%' },
+  report: { title: '工程原理图与物料清单', bom: '物料清单', recommendations: '工程建议', alerts: '实时校验', qty: '数量', unit: '单价 USD', total: '合计' },
+  alerts: { voltageMismatch: '电池电压与逆变器直流母线不匹配。', mpptOverVoltage: '光伏组串开路电压超过逆变器 MPPT 上限。', mpptOverPower: '光伏功率超过逆变器 MPPT 输入额定值。', inverterOverload: '已接负荷与启动冲击超过逆变器额定值。', unconnected: '该组件已放置但尚未接线。', dodBreach: '电池在 {hour}:00 低于安全放电深度下限。', ok: '当前小时的接线系统电气一致。' },
+  wire: { title: '所选电缆', watts: '功率', amps: '电流', volts: '电压', cable: '电缆', breaker: '断路器' },
+  ports: { pvOut: '光伏直流输出', pvIn: '光伏输入', battery: '电池直流', acIn: '市电/发电机输入', acOut: '交流负荷输出', dcBus: '直流母线', dcIn: '直流输入', dcOut: '直流输出', acOut1: '交流输出 1', acOut2: '交流输出 2', acOut3: '交流输出 3', acOut4: '交流输出 4' },
+  recs: { switch48v: '逆变器达到 5 kVA 后请使用 48 V 母线。', keepBus: '保持电池电压与逆变器直流母线一致。', sizeCables: '按每根导线的实时电流选择交直流电缆截面。' },
+  faq: { title: '工作室说明', body: '电缆跟随已接线的拓扑。电压、MPPT、过载和未接线检查会随每次编辑更新。' },
+  format: { w: '{n} W', h: '{n} 小时', pct: '{n}%', usd: '${n}' },
+}

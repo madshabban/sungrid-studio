@@ -1,0 +1,26 @@
+import type { Messages } from '../messages.ts'
+
+export const tr: Messages = {
+  app: { name: 'SunGrid Studio', subtitle: 'Görsel güneş mühendisliği ve kablolama stüdyosu', tagline: 'Donanımı yerleştirin, kabloları çizin ve canlı 24 saatlik güç sistemini izleyin.' },
+  theme: { dark: 'Koyu', light: 'Açık', toggle: 'Renk temasını değiştir' },
+  lang: { label: 'Dil' },
+  actions: { share: 'Bağlantıyı paylaş', copied: 'Bağlantı kopyalandı', print: 'Yazdır / PDF', undo: 'Geri al', redo: 'Yinele', clear: 'Tuvali temizle', fit: 'Sığdır', templates: 'Şablonlar', report: '24s grafik ve malzeme', close: 'Kapat', delete: 'Sil', duplicate: 'Çoğalt', rotate: 'Döndür' },
+  palette: { title: 'Donanım paleti', search: 'Bileşen ara', hint: 'Tuvale sürükleyin veya tıklayıp yerleştirin.' , collapse: 'Paleti gizle', expand: 'Paleti göster' },
+  groups: { pv: 'PV dizileri', inverter: 'Hibrit inverterler', battery: 'Batarya bankaları', source: 'Kaynaklar', protection: 'Koruma', load: 'Cihazlar' },
+  nodes: { pv450: 'PV dizi 450 W mono', pv550: 'PV dizi 550 W çift yüz', pv650: 'PV dizi 650 W N-Type', inv3: 'Hibrit inverter 3 kVA 24 V', inv5: 'Hibrit inverter 5 kVA 48 V', inv8: 'Hibrit inverter 8 kVA 48 V', inv11: 'Hibrit inverter 11 kVA 48 V', bat12gel: '12 V 200 Ah tübüler / jel', bat24lfp: '24 V 100 Ah LiFePO4', bat48lfp: 'LiFePO4 raf 48 V 100 Ah', grid: 'Şebeke sayacı', generator: 'Yedek jeneratör', dcIsolator: 'DC izolatör / kesici', acPanel: 'AC dağıtım panosu', ac1inv: 'İnverter klima 1 ton', ac1std: 'Standart klima 1 ton', ac2inv: 'İnverter klima 2 ton', fridge: 'İnverter buzdolabı', pump: 'Pompa 0,5 HP', tv: 'Akıllı TV', router: 'Wi-Fi yönlendirici + ONT', led: 'LED paketi', washer: 'Çamaşır makinesi', laptop: 'Dizüstü / PC', heater: 'Isıtıcı', custom: 'Özel cihaz' },
+  empty: { hint: 'Bileşenleri paletten sürükleyin veya bir başlangıç şablonuna tıklayın' },
+  templates: { title: 'Başlangıç şablonları', smallHome: 'Küçük ev 3 kVA', smallHomeHint: 'Buzdolabı, ışık, yönlendirici ve TV ile kablolu yedek', familyHome: 'Aile evi 5 kVA + inverter klima', familyHomeHint: '1 ton inverter klima, buzdolabı, pompa ve çamaşır makinesi ile günlük konfor', cabin: 'Şebekesiz kulübe 8 kVA', cabinHint: 'Jeneratör yedekli bağımsız güneş kulübesi' },
+  inspector: { title: 'Denetçi', empty: 'Özellikleri düzenlemek için bir bileşen veya kablo seçin.', qty: 'Adet', watts: 'Watt', series: 'Seri paneller', parallel: 'Paralel stringler', tilt: 'Eğim °', azimuth: 'Azimut °', batteries: 'Batarya adedi', price: 'Birim fiyat USD', enabled: 'Etkin', schedule: 'Program', gridHours: 'Şebeke saatleri', genKva: 'Jeneratör kVA', name: 'Ad', dayHours: 'Gündüz saatleri', nightHours: 'Gece saatleri' , collapse: 'Denetçiyi gizle', expand: 'Denetçiyi göster' },
+  schedules: { always: '24 saat', day: 'Gündüz', night: 'Gece', evening: 'Akşam tepesi', morning: 'Sabah', custom: 'Özel saatler' },
+  kpi: { solar: 'Güneş', load: 'Yük', soc: 'Batarya SoC', autonomy: 'Otonomi', cost: 'Maliyet' },
+  dock: { play: 'Oynat', pause: 'Duraklat', hour: 'Saat', city: 'Şehir', season: 'Mevsim', summer: 'Yaz', shoulder: 'İlkbahar / sonbahar', winter: 'Kış', day: 'Gündüz', night: 'Gece' },
+  cities: { damascus: 'Şam', beirut: 'Beyrut', amman: 'Amman', baghdad: 'Bağdat', cairo: 'Kahire', riyadh: 'Riyad', dubai: 'Dubai', sanaa: 'Sana', casablanca: 'Kazablanka', istanbul: 'İstanbul', madrid: 'Madrid', berlin: 'Berlin', rome: 'Roma', phoenix: 'Phoenix', losangeles: 'Los Angeles', custom: 'Özel PSH' },
+  chart: { title: '24 saatlik simülasyon', solar: 'Güneş PV', load: 'Ev yükü', soc: 'Batarya SoC', grid: 'Şebeke / jeneratör', dod: 'DoD güvenlik tabanı', hour: 'Saat', net: 'Net', tooltip: '{hour}:00  Güneş {solar} W  Yük {load} W  Net {net} W  SoC {soc}%' },
+  report: { title: 'Mühendislik şeması ve malzeme', bom: 'Malzeme listesi', recommendations: 'Öneriler', alerts: 'Canlı doğrulama', qty: 'Adet', unit: 'Birim USD', total: 'Toplam' },
+  alerts: { voltageMismatch: 'Batarya gerilimi inverter DC barasıyla eşleşmiyor.', mpptOverVoltage: 'PV string Voc değeri inverter MPPT sınırını aşıyor.', mpptOverPower: 'PV gücü inverter MPPT girişini aşıyor.', inverterOverload: 'Bağlı yükler ve kalkış inverter değerini aşıyor.', unconnected: 'Bu bileşen yerleştirildi ancak kablolanmadı.', dodBreach: 'Batarya {hour}:00’de güvenli DoD tabanının altına iniyor.', ok: 'Kablolu sistem bu saatte elektriksel olarak tutarlı.' },
+  wire: { title: 'Seçili kablo', watts: 'Güç', amps: 'Akım', volts: 'Gerilim', cable: 'Kablo', breaker: 'Kesici' },
+  ports: { pvOut: 'PV DC çıkış', pvIn: 'PV giriş', battery: 'Batarya DC', acIn: 'Şebeke/jeneratör giriş', acOut: 'AC yük çıkış', dcBus: 'DC bara', dcIn: 'DC giriş', dcOut: 'DC çıkış', acOut1: 'AC çıkış 1', acOut2: 'AC çıkış 2', acOut3: 'AC çıkış 3', acOut4: 'AC çıkış 4' },
+  recs: { switch48v: 'İnverter 5 kVA’ya ulaşınca 48 V bara kullanın.', keepBus: 'Batarya gerilimini inverter DC barasıyla eşleştirin.', sizeCables: 'DC ve AC kabloları her teldeki canlı akıma göre boyutlandırın.' },
+  faq: { title: 'Stüdyo notları', body: 'Kablolar bağlı grafiği izler. Gerilim, MPPT, aşırı yük ve bağlantısız denetimler her düzenlemede güncellenir.' },
+  format: { w: '{n} W', h: '{n} sa', pct: '%{n}', usd: '{n} $' },
+}

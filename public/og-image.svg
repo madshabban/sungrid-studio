@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#07090C"/>
+  <circle cx="980" cy="80" r="220" fill="#F59E0B" fill-opacity="0.12"/>
+  <circle cx="160" cy="560" r="200" fill="#10B981" fill-opacity="0.1"/>
+  <g transform="translate(88 168) scale(4.4)">
+    <rect width="64" height="64" rx="16" fill="#0B1220"/>
+    <circle cx="32" cy="28" r="11" fill="#F59E0B"/>
+    <circle cx="32" cy="28" r="6.5" fill="#0B1220"/>
+    <g stroke="#FBBF24" stroke-width="2.2" stroke-linecap="round">
+      <path d="M32 8.5v5"/>
+      <path d="M32 42.5v5"/>
+      <path d="M12.5 28h5"/>
+      <path d="M46.5 28h5"/>
+      <path d="M18.2 14.2l3.5 3.5"/>
+      <path d="M42.3 38.3l3.5 3.5"/>
+      <path d="M45.8 14.2l-3.5 3.5"/>
+      <path d="M21.7 38.3l-3.5 3.5"/>
+    </g>
+    <path d="M18 50h28" stroke="#10B981" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M24 50v5M32 50v5M40 50v5" stroke="#34D399" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M29.2 24.2 34.8 24.2 31.4 30.2 36.2 30.2 27.6 40.2 30.4 32.4 26.2 32.4Z" fill="#F8FAFC"/>
+  </g>
+  <text x="430" y="280" fill="#F4F1EA" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="700">SunGrid Studio</text>
+  <text x="430" y="340" fill="#F59E0B" font-family="Inter, Arial, sans-serif" font-size="28">Interactive solar and power load studio</text>
+  <text x="430" y="400" fill="#9AA6B2" font-family="Inter, Arial, sans-serif" font-size="22">Inverter · Battery · PV array · 24-hour simulation</text>
+</svg>
